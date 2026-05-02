@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Marlin Logistics — Global Freight Solutions</title>
+  <meta name="description" content="Blue Marlin delivers fast, reliable freight solutions across sea, air, and land. 2000+ shipments, 50+ countries covered." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════ NAVIGATION ══════════════════ -->
+  <header class="nav-header" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <svg class="logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="17" stroke="url(#logoGrad)" stroke-width="2"/>
+          <path d="M6 22 C10 16, 16 13, 22 15 L28 17 L20 14 C24 12, 28 13, 30 16" stroke="url(#logoGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M8 24 Q18 28 28 22" stroke="#00D4FF" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.7"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36">
+              <stop offset="0%" stop-color="#00D4FF"/>
+              <stop offset="100%" stop-color="#0A6EBD"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">BLUE<span class="logo-accent">MARLIN</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#process" class="nav-link">How It Works</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#quote" class="nav-cta">Get Quote</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Global Logistics,<br />
+        <span class="hero-title-accent">Delivered with</span><br />
+        <span class="hero-title-main">Precision.</span>
+      </h1>
+      <p class="hero-sub">Fast, reliable freight solutions across sea, air, and land.<br />Your cargo. Our commitment. Worldwide.</p>
+
+      <div class="hero-actions">
+        <a href="#quote" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Get a Quote
+        </a>
+        <a href="https://wa.me/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.67 15.933C17.4 15.78 15.93 14.98 15.67 14.89C15.4 14.8 15.2 14.9 15.04 15.06C14.9 15.2 14.5 15.73 14.38 15.89C14.27 16.05 14.14 16.06 13.98 15.96C13.82 15.86 13.3 15.62 12.63 15.05C12.11 14.59 11.75 14.02 11.64 13.86C11.53 13.7 11.62 13.59 11.71 13.49C11.78 13.41 11.87 13.27 11.96 13.16C12.05 13.05 12.09 12.96 12.17 12.8C12.25 12.64 12.22 12.52 12.16 12.4C12.1 12.3 11.77 11.68 11.53 11.12C11.31 10.6 11.07 10.68 10.88 10.67L10.53 10.67C10.35 10.67 10.05 10.73 9.79 10.99C9.53 11.25 8.77 11.97 8.77 12.59C8.77 13.21 9.81 13.81 10.1 14.17C10.39 14.53 11.99 17.07 14.63 18.1C15.25 18.33 15.78 18.46 16.19 18.55C16.81 18.7 17.37 18.67 17.82 18.61C18.32 18.54 19.36 18.05 19.6 17.51C19.84 16.97 19.84 16.52 19.78 16.41C19.72 16.3 19.51 16.23 19.24 16.08M12 2C6.48 2 2 6.48 2 12C2 13.54 2.29 15.02 2.84 16.37L2 22L7.73 21.16C9.08 21.68 10.57 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-count="2000">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Shipments Delivered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="50">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Countries Covered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">24</span><span class="stat-slash">/7</span>
+          <span class="stat-label">Expert Support</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TRUST INDICATORS ══════════════════ -->
+  <section class="trust-section reveal">
+    <div class="container">
+      <p class="trust-label">Trusted by industry leaders & global brands</p>
+      <div class="partners-track-wrap">
+        <div class="partners-track" id="partnerTrack">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SERVICES ══════════════════ -->
+  <section class="services-section reveal" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">End-to-End <span class="accent">Freight Solutions</span></h2>
+        <p class="section-sub">From origin to destination — we handle every mile with precision and care.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-card" style="--delay:0.0s">
+          <div class="service-card-img">
+            <img src="assets/images/ocean freight.jpg" alt="Ocean Freight" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Ocean Freight</h3>
+            <p>FCL & LCL container solutions across major global shipping lanes. Competitive rates with end-to-end visibility.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-card" style="--delay:0.1s">
+          <div class="service-card-img">
+            <img src="assets/images/air freight.jpeg" alt="Air Freight" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Air Freight</h3>
+            <p>Time-critical shipments handled with speed and security. Direct & consolidated air cargo to 150+ destinations.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-card" style="--delay:0.2s">
+          <div class="service-card-img">
+            <img src="assets/images/Road transport.png" alt="Road Transport" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Road Transport</h3>
+            <p>Cross-border trucking with GPS-tracked vehicles. Full and partial loads across West & East Africa and beyond.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-card" style="--delay:0.3s">
+          <div class="service-card-img">
+            <img src="assets/images/warehouse.avif" alt="Warehousing" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Warehousing</h3>
+            <p>Secure, climate-controlled storage facilities with real-time inventory management and pick & pack services.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-card" style="--delay:0.4s">
+          <div class="service-card-img">
+            <img src="assets/images/custom clearing.jpg" alt="Customs Clearance" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Customs Clearance</h3>
+            <p>Expert customs brokerage for stress-free import/export. We navigate complex regulations so you don't have to.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="service-card reveal-card" style="--delay:0.5s">
+          <div class="service-card-img">
+            <img src="assets/images/Last-Mile-Delivery.jpg" alt="Last-Mile Delivery" class="service-img">
+          </div>
+          <div class="service-card-body">
+            <h3>Last-Mile Delivery</h3>
+            <p>Precision final-leg delivery with real-time tracking and proof of delivery — from warehouse to doorstep.</p>
+            <a href="#contact" class="service-link">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ WHY CHOOSE US ══════════════════ -->
+  <section class="why-section reveal" id="about">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-visual">
+          <div class="why-img-block">
+            <div class="why-img-main">
+              <div class="why-img-inner">
+                <img src="assets/images/why us.jpg" alt="Blue Marlin operations overview" class="why-img" />
+              </div>
+            </div>
+            <div class="why-img-float">
+              <div class="why-float-stat">
+                <span class="float-num">98.7%</span>
+                <span class="float-lbl">On-Time Delivery Rate</span>
+              </div>
+            </div>
+            <div class="why-img-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>ISO Certified</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-content">
+          <span class="section-tag">Why Blue Marlin</span>
+          <h2 class="section-title">The Freight Partner <span class="accent">Built for Scale</span></h2>
+          <p class="why-intro">We combine deep maritime expertise with cutting-edge logistics technology to deliver seamless freight solutions — from a single container to complex multi-modal supply chains.</p>
+
+          <div class="why-features">
+            <div class="why-feature">
+              <div class="feature-icon">
+                <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=120&q=80" alt="Fast transit" />
+              </div>
+              <div class="feature-text">
+                <h4>Lightning-Fast Transit</h4>
+                <p>Optimized routing and carrier relationships guarantee the fastest possible delivery windows across all modes.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="feature-icon">
+                <img src="assets/images/secure handling.jpg" alt="Secure handling" />
+              </div>
+              <div class="feature-text">
+                <h4>Secure Handling</h4>
+                <p>GPS tracking, tamper-evident seals, and insured shipments for full peace of mind, every step of the way.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="feature-icon">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=120&q=80" alt="Global reach" />
+              </div>
+              <div class="feature-text">
+                <h4>True Global Reach</h4>
+                <p>50+ country network with local agents who know the ports, the regulations, and the best routes.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="feature-icon">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=120&q=80" alt="24/7 support" />
+              </div>
+              <div class="feature-text">
+                <h4>24/7 Live Support</h4>
+                <p>Dedicated account managers and a round-the-clock support desk, ready when you need us most.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            Partner With Us
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PROCESS ══════════════════ -->
+  <section class="process-section reveal" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">Simple Process, <span class="accent">Flawless Execution</span></h2>
+        <p class="section-sub">Four streamlined steps from inquiry to delivery.</p>
+      </div>
+
+      <div class="process-flow">
+        <div class="process-line" id="processLine"></div>
+
+        <div class="process-step reveal-step" data-step="01">
+          <div class="step-node">
+            <div class="step-ring"></div>
+            <div class="step-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+            </div>
+          </div>
+          <div class="step-content">
+            <span class="step-number">01</span>
+            <h4>Request Quote</h4>
+            <p>Submit your shipment details — origin, destination, cargo type, and timeline.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-step" data-step="02">
+          <div class="step-node">
+            <div class="step-ring"></div>
+            <div class="step-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+          </div>
+          <div class="step-content">
+            <span class="step-number">02</span>
+            <h4>We Plan & Schedule</h4>
+            <p>Our experts design the optimal route and coordinate all logistics partners.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-step" data-step="03">
+          <div class="step-node">
+            <div class="step-ring"></div>
+            <div class="step-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+          </div>
+          <div class="step-content">
+            <span class="step-number">03</span>
+            <h4>Shipment in Transit</h4>
+            <p>Track your cargo in real-time with live status updates, every mile of the journey.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-step" data-step="04">
+          <div class="step-node">
+            <div class="step-ring"></div>
+            <div class="step-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+          </div>
+          <div class="step-content">
+            <span class="step-number">04</span>
+            <h4>Delivered Safely</h4>
+            <p>Proof of delivery, signed documentation, and post-delivery support included.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+  <section class="testimonials-section reveal" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Stories</span>
+        <h2 class="section-title">Trusted by <span class="accent">Industry Leaders</span></h2>
+      </div>
+
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Blue Marlin handled our complex multi-port container shipment flawlessly. The real-time tracking and dedicated account manager made all the difference. We've now migrated all our West Africa logistics to them."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #0A6EBD, #00D4FF)">MK</div>
+              <div class="testimonial-info">
+                <span class="testimonial-name">Marcus Kowalski</span>
+                <span class="testimonial-role">Supply Chain Director</span>
+                <span class="testimonial-company">Global Commodities Ltd.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"Exceptional customs clearance support saved our shipment from a 3-week delay. Their team knows every regulation and has relationships at every major port. Absolutely professional."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #005C8A, #0A9BAB)">AT</div>
+              <div class="testimonial-info">
+                <span class="testimonial-name">Amara Turay</span>
+                <span class="testimonial-role">Head of Procurement</span>
+                <span class="testimonial-company">West Africa Trade Group</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"We switched from a major carrier to Blue Marlin for our air freight operations. The cost savings were 22% and the transit times actually improved. Highly recommend for time-critical cargo."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #1A3A6B, #00A8CC)">JL</div>
+              <div class="testimonial-info">
+                <span class="testimonial-name">Jennifer Liao</span>
+                <span class="testimonial-role">VP Operations</span>
+                <span class="testimonial-company">Pacific Rim Exports Inc.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">"From door to port in Lagos, Blue Marlin was seamless. Their warehousing facility was clean, organized, and the inventory system integrated perfectly with our ERP. Best logistics partner we've had."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #003566, #0096C7)">DO</div>
+              <div class="testimonial-info">
+                <span class="testimonial-name">David Okonkwo</span>
+                <span class="testimonial-role">CEO</span>
+                <span class="testimonial-company">NigerDelta Imports</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" id="prevBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn next" id="nextBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════ BIG CTA ══════════════════ -->
+  <section class="cta-section reveal">
+    <div class="cta-bg-anim" id="ctaBg"></div>
+    <div class="container">
+      <div class="cta-inner">
+        <span class="cta-eyebrow">Ready to ship?</span>
+        <h2 class="cta-title">Ready to Move <span class="cta-accent">Your Cargo?</span></h2>
+        <p class="cta-sub">Join 500+ businesses who trust Blue Marlin with their most critical freight.<br />Get a quote in under 60 seconds.</p>
+        <div class="cta-actions">
+          <a href="#quote" class="btn btn-white btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Get a Quote
+          </a>
+          <a href="#contact" class="btn btn-outline-white btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12"/><path d="M1.07 3.4A2 2 0 0 1 3 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91"/></svg>
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CONTACT ══════════════════ -->
+  <section class="contact-section reveal" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="accent">Talk Freight</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 1 8 8c0 6-8 14-8 14S4 16 4 10a8 8 0 0 1 8-8z"/></svg>
+            </div>
+            <div>
+              <h5>Our Office</h5>
+              <p>12 Lightfoot Boston Street,<br/>Freetown, Sierra Leone</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.07 3.4 2 2 0 0 1 3 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6.29 6.29l1.14-1.14a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 25 16.92z"/></svg>
+            </div>
+            <div>
+              <h5>Phone</h5>
+              <p>+232 74 050 509<br/>+232 99 002 960</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h5>Email</h5>
+              <p>info@bluemarlin.sl<br/>freight@bluemarlin.sl</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <div class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your full name" />
+              </div>
+              <div class="form-group">
+                <label>Company</label>
+                <input type="text" placeholder="Company name" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" />
+              </div>
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" placeholder="23274050509" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Service Needed</label>
+              <select>
+                <option>Select a service</option>
+                <option>Ocean Freight</option>
+                <option>Air Freight</option>
+                <option>Road Transport</option>
+                <option>Warehousing</option>
+                <option>Customs Clearance</option>
+                <option>Last-Mile Delivery</option>
+                <option>Full Supply Chain</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell us about your shipment requirements..." rows="4"></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" id="contactSubmit">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Quote Form -->
+  <div class="quick-quote" id="quote">
+    <div class="quick-quote-header">
+      <span>Quick Quote</span>
+      <span class="qq-sub">Instant estimate in seconds</span>
+    </div>
+    <div class="quick-quote-form">
+      <div class="qq-field">
+        <label>Origin</label>
+        <div class="qq-input-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2.5"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 1 8 8c0 6-8 14-8 14S4 16 4 10a8 8 0 0 1 8-8z"/></svg>
+          <input type="text" placeholder="City or Port" />
+        </div>
+      </div>
+      <div class="qq-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="qq-field">
+        <label>Destination</label>
+        <div class="qq-input-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <input type="text" placeholder="City or Port" />
+        </div>
+      </div>
+      <div class="qq-field">
+        <label>Cargo Type</label>
+        <div class="qq-input-wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          <select>
+            <option value="">Select Type</option>
+            <option>General Cargo</option>
+            <option>Container (FCL)</option>
+            <option>Container (LCL)</option>
+            <option>Bulk Cargo</option>
+            <option>Hazardous Goods</option>
+            <option>Perishables</option>
+            <option>Oversized Cargo</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary qq-submit">
+        Get Quote
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="nav-logo footer-logo">
+              <svg class="logo-icon" width="32" height="32" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="18" r="17" stroke="url(#footerLogoGrad)" stroke-width="2"/>
+                <path d="M6 22 C10 16, 16 13, 22 15 L28 17 L20 14 C24 12, 28 13, 30 16" stroke="url(#footerLogoGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <path d="M8 24 Q18 28 28 22" stroke="#00D4FF" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.7"/>
+                <defs>
+                  <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="36" y2="36">
+                    <stop offset="0%" stop-color="#00D4FF"/>
+                    <stop offset="100%" stop-color="#0A6EBD"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="logo-text">BLUE<span class="logo-accent">MARLIN</span></span>
+            </a>
+            <p class="footer-tagline">Global Logistics, Delivered with Precision. Your trusted freight partner across sea, air, and land.</p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#services">Ocean Freight</a></li>
+              <li><a href="#services">Air Freight</a></li>
+              <li><a href="#services">Road Transport</a></li>
+              <li><a href="#services">Warehousing</a></li>
+              <li><a href="#services">Customs Clearance</a></li>
+              <li><a href="#services">Last-Mile Delivery</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#process">How It Works</a></li>
+              <li><a href="#testimonials">Case Studies</a></li>
+              <li><a href="#contact">Careers</a></li>
+              <li><a href="#contact">Press</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <ul class="contact-list">
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 1 8 8c0 6-8 14-8 14S4 16 4 10a8 8 0 0 1 8-8z"/></svg>
+                Freetown, Sierra Leone
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/></svg>
+                +232 74 050 509
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                info@bluemarlin.sl
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Blue Marlin Logistics Ltd. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    <span id="toastMsg">Message sent successfully!</span>
+  </div>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+    <div class="whatsapp-pulse"></div>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51A9.9 9.9 0 0010 7c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.514 5.84L.057 23.888a.5.5 0 00.609.611l6.102-1.601A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.002-1.37l-.359-.214-3.721.976.993-3.628-.234-.373A9.818 9.818 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
